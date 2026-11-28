@@ -29,7 +29,7 @@
 		"type": "git",
 		"url": "git+https://github.com/lcmaren/fenceless.git"
 	},
-	"homepage": "https://github.com/lcmaren/fenceless#readme",
+	"homepage": "https://fenceless.lcmaren.com",
 	"bugs": {
 		"url": "https://github.com/lcmaren/fenceless/issues"
 	},
